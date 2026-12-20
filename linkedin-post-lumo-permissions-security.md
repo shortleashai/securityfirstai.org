@@ -2,7 +2,10 @@ For those who don't know, Proton is a true security-first tech company. Every pr
 
 All that is just a preface to show something that I recently learned using their latest end-to-end encrypted product: Lumo Code. It's fashioned in a similar manner as Claude Code. Like Claude Code it has a fine-grained permissions feature. Personally, I've found these configurations to be at least initially opaque, but I can be a little slow sometimes. In any case, the AIs were not much help either. Lumo Code uses a permissions.json file, and I asked the AI to make a sample perm file that would limit the model to only specific bash commands, specific tools, and only in specific folders. It tried to follow the officially published documentation. It didn't work at all, so I knew we’d have to meticulously follow a process of trial and error to figure the perm file and secure my AI.
 
-This is probably already obvious to many, but after a few tests, it was finally clear to me that the key to the file is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately the AI loves its, so with that new insight, we figured out some basic guidelines for creating a strong permission file to keep your AI on a short leash to prevent over privileged access. Along with these guidelines we also created a couple sample perm files for Linux and Windows.
+This is probably already obvious to many, but after a few tests, it was finally clear to me that the key to the permissions is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately the AI loves its, so with that new insight, we figured out some basic guidelines for creating a strong permission file to keep your AI on a short leash to prevent over privileged access. Along with these guidelines we also created a couple sample perm files for Linux and Windows:
+
+- Linux: https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-linux.json
+- Windows: https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-windows.json
 
 Guidelines for a permissions.json file:
 
