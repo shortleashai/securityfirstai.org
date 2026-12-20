@@ -7,6 +7,11 @@ This is probably already obvious to many, but after a few tests, it was finally 
 - Linux: [sample-permissions-linux.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-linux.json)
 - Windows: [sample-permissions-windows.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-windows.json)
 
+Since Claude Code's permission syntax is close to Lumo's, we also wrote equivalent sample files for it. These are untested, so treat them as a starting point rather than a proven configuration, and feedback is welcome:
+
+- Linux: [sample-claude-permissions-linux.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-claude-permissions-linux.json)
+- Windows: [sample-claude-permissions-windows.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-claude-permissions-windows.json)
+
 Guidelines for a permissions.json file:
 
 1. Rules match text, not paths. 'ls ./..' passes a rule written for "this folder". Anchor allows to absolute paths, and deny any command containing '..'.
