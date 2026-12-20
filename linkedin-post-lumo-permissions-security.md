@@ -1,16 +1,14 @@
-For those who don't know, Proton is a true security-first tech company. Every product they offer is end-to-end encrypted and most if not all of the client-end applications are open source. I'm not sponsored or affiliated in any way (wish I was!), but I am a big fan and have been a subscriber for a long time, probably 10 years now.
+For those who don't know, Proton is a true security-first tech company. Every product they offer is end-to-end encrypted and most, if not all, of the client-end applications are open source. I'm not sponsored or affiliated in any way (I wish I was. If anyone from Proton sees this-call me!), but I am a big fan and have been a subscriber for a long time, probably 10 years now...
 
-All that is just a preface to show something that I recently learned using their latest end-to-end encrypted product: Lumo Code. It's fashioned in a similar manner as Claude Code. Like Claude Code it has a fine-grained permissions feature. Personally, I've found these configurations to be at least initially opaque, but I can be a little slow sometimes. In any case, the AIs were not much help either. Lumo Code uses a permissions.json file, and I asked the AI to make a sample perm file that would limit the model to only specific bash commands, specific tools, and only in specific folders. It tried to follow the officially published documentation. It didn't work at all, so I knew we’d have to meticulously follow a process of trial and error to figure the perm file and secure my AI.
+All that is just a preface to show something I recently learned using their latest products, Lumo Code, which I think needs to be shared. Lumo Code is similar to Claude Code but is private with end-to-end encrypted. Like Claude Code it has a fine-grained permissions feature. Personally, I've found the configuration documentation to be at bit confusing, and the AI couldn't seem to get it quite right either. Lumo Code uses a permissions.json file, and I asked the AI to make a sample perm file that would limit the model to only specific bash commands, specific tools, and only in specific folders. It tried to follow the officially documentation, but it didn't work at all. 
 
-This is probably already obvious to many, but after a few tests, it was finally clear to me that the key to the permissions is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately the AI loves its, so with that new insight, we figured out some basic guidelines for creating a strong permission file to keep your AI on a short leash to prevent over privileged access. Along with these guidelines we also created a couple sample perm files for Linux and Windows:
+I wasn't going to let this go. AI's can go from brilliant to unhinged cat that just saw a laser in a second, so it needs to be kept on a short leash. To better understand the security model, I simplified the permissions file and began testing by a process of trial and error until I understood the limits and mechanism of the fine grained security ruless is probab.
+
+These are probably already obvious to many, but after some back and forth with Lumo it finally because clear to me that the key to the permissions is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately the AI loves its, so with that new insight, we figured out some basic guidelines for creating a strong permission file to keep your AI on a short leash to prevent over privileged access. Along with these guidelines I thought it would be helpful to provide some sample perm files for Windows and Linux:
 
 - Linux: [sample-permissions-linux.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-linux.json)
 - Windows: [sample-permissions-windows.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-windows.json)
 
-Since Claude Code's permission syntax is close to Lumo's, we also wrote equivalent sample files for it. These are untested, so treat them as a starting point rather than a proven configuration, and feedback is welcome:
-
-- Linux: [sample-claude-permissions-linux.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-claude-permissions-linux.json)
-- Windows: [sample-claude-permissions-windows.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-claude-permissions-windows.json)
 
 Guidelines for a permissions.json file:
 
@@ -33,3 +31,8 @@ Guidelines for a permissions.json file:
 8. Test your own perm config before trusting it.
 
 Based on my read of the Claude Code permissions documentation, these guidelines translate over well. The main differences are that Claude Code's rules live under a 'permissions' key in a settings file (project, local, or user level) rather than in a separate permissions.json, and that Claude Code has modes that loosen the rules. bypassPermissions skips prompts and ignores allow rules, though deny rules still apply in every mode.
+
+Since Claude Code's permission syntax is close to Lumo's, we also wrote equivalent sample files for it. These are untested, so treat them as a starting point rather than a proven configuration, and feedback is welcome:
+
+- Linux: [sample-claude-permissions-linux.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-claude-permissions-linux.json)
+- Windows: [sample-claude-permissions-windows.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-claude-permissions-windows.json)
