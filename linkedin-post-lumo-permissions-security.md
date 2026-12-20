@@ -4,7 +4,7 @@ All that is just a preface to show something that I recently learned using their
 
 This is probably already obvious to many, but after a few tests, it was finally clear to me that the key to the file is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately the AI loves its, so with that new insight, we figured out some basic guidelines for creating a strong permission file to keep your AI on a short leash to prevent over privileged access. Along with these guidelines we also created a couple sample perm files for Linux and Windows.
 
-These Guidelines for a permissions.json file:
+Guidelines for a permissions.json file:
 
 1. Rules match text, not paths. 'ls ./..' passes a rule written for "this folder". Anchor allows to absolute paths, and deny any command containing '..'.
 
@@ -24,4 +24,4 @@ These Guidelines for a permissions.json file:
 
 8. Test your own perm config before trusting it.
 
-Based on my read of the claude code permissions configuration, these guidelines translate over well, but the the rules are part of the settings.json file.
+Based on my read of the Claude Code permissions documentation, these guidelines translate over well. The main differences are that Claude Code's rules live under a 'permissions' key in a settings file (project, local, or user level) rather than in a separate permissions.json, and that Claude Code has modes that loosen the rules. bypassPermissions skips prompts and ignores allow rules, though deny rules still apply in every mode.
