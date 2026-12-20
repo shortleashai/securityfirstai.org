@@ -1,0 +1,7 @@
+title: Security First AI
+description: Notes on AI agent security, permissions, and the tools I break on purpose.
+url: https://securityfirstai.org
+baseurl: ""
+theme: minima
+markdown: kramdown
+show_excerpts: true

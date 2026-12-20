@@ -1,3 +1,9 @@
+---
+layout: post
+title: "Lumo Code Permissions: What Works, With Samples"
+date: 2026-12-20
+---
+
 For those who don't know, Proton is a true security-first tech company. They design their products around end-to-end encrypted and most, if not all, of the client-end applications are open source. I'm not sponsored or affiliated in any way (I wish I was. If anyone from Proton sees this-call me!), but I am a big fan and have been a subscriber for a long time, probably 10 years now...
 
 All that is just a preface to share something I recently learned using one of their latest products. Lumo Code is similar to Claude Code but is private and end-to-end encrypted. Like Claude Code it has a fine-grained permissions feature. Personally, I found the configuration documentation to be a little confusing, and the AI couldn't seem to get it right either. I learned that Lumo Code uses a permissions.json file, so I asked the AI to make a sample perm file that would limit the harness to only specific bash commands, specific tools, and only in specific folders. Even after fully reviewing the official documentation and several attempts, it still couldn't get it to work correctly.
