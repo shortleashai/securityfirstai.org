@@ -13,4 +13,4 @@ Notes on AI agent security, permissions, and the tools I break on purpose.
 
 ## Code
 
-- [lumo-permissions-samples on GitHub](https://github.com/GlyndenOpSec/lumo-permissions-samples) — sample permission files and this write-up.
+- [lumo-permissions-samples on GitHub](https://github.com/shortleashai/lumo-permissions-samples) — sample permission files and this write-up.
