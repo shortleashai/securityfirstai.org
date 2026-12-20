@@ -55,7 +55,10 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
 
 ## Pending / next ideas
 
-- Analytics: Cloudflare Web Analytics (free, cookieless) — snippet in default.html.
+- Analytics: live. Cloudflare Web Analytics beacon (token 850c62fa... in
+  _layouts/default.html, before </body>). Installed via the "Enable with JS
+  Snippet installation" RUM setting because the zone is grey-cloud — automatic
+  injection cannot work. Dashboard: Analytics & Logs -> Web Analytics.
 - Code highlighting works out of the box via Rouge (Jekyll default) with ``` fenced blocks.
 - Comments are live on post pages via giscus (GitHub Discussions, "General"
   category, repo-id R_kgDOWaUX_A, category-id DIC_kwDOWaUX_M4DN8An, mapped by
