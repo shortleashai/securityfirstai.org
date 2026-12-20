@@ -1,38 +1,69 @@
-Lumo Code Permissions Samples
+# Security First AI — securityfirstai.org
 
-Hardening samples for the Lumo Code agent harness, distilled from a full-day security drill: we attacked our own permissions.json to map exactly where the walls hold and where they don't.
+Source of the blog at <https://securityfirstai.org>: notes on AI agent
+security, permissions, and the tools I break on purpose.
 
-Claude Code equivalents
+Built with plain Jekyll and served by GitHub Pages from `main`. No theme, no
+build step, no dependencies beyond what GitHub Pages provides.
 
-The same rules restated for Claude Code, whose rules live in the 'permissions' key of a settings file (project, local, or user level) rather than a standalone permissions.json. Claude Code settings files are strict JSON with no comments, so these files carry none.
+## What lives here
 
-* sample-claude-permissions-linux.json   - Claude Code settings for the average Linux user
-* sample-claude-permissions-windows.json - Claude Code settings for the average Windows user
+```
+_config.yml            site title, description, URL, permalinks
+_layouts/
+  default.html         page shell: head/SEO, header nav, footer, analytics beacon
+  post.html            post page: title, byline, reading time, post footer, comments
+_posts/                one Markdown file per post: YYYY-MM-DD-slug.md
+index.html             home page: hero + auto-generated post list
+archive.md             /archive/ — year-grouped timeline of all posts
+about.md               /about/
+404.html               custom not-found page
+assets/css/style.css   all styling (CSS variables, light + dark)
+assets/img/            favicon and post images
+samples/<post-slug>/   downloadable files that belong to a post
+CNAME                  custom domain
+BLOG-RUNBOOK.md        operations runbook (DNS, publishing, quirks)
+```
 
-Claude Code differences from Lumo Code:
+## Publishing a post
 
-* Deny rules hold in every mode, including bypassPermissions.
-* bypassPermissions skips prompts and ignores allow rules; there is no comparable loosening mode in Lumo.
-* dontAsk mode denies anything that would prompt, which is effectively default-deny.
-* Read and Edit rules are path-based (gitignore syntax), while Bash rules match command text as in Lumo.
-* The settings file is strict JSON: a typo is reported as a Settings Error at startup rather than silently disabling the rules.
+1. Create `_posts/YYYY-MM-DD-my-slug.md` with front matter:
 
-Contents
+   ```yaml
+   ---
+   layout: post
+   title: "Post Title"
+   date: YYYY-MM-DD
+   description: "One-sentence summary for search and social cards."
+   image: /assets/img/some-thumbnail.jpg
+   author: Short Leash
+   ---
+   ```
 
-* sample-permissions-linux.json   - starter permissions for the average Linux user
-* sample-permissions-windows.json - starter permissions for the average Windows user
-* linkedin-post-lumo-permissions-security.md - write-up of what we learned
+2. Write the body in Markdown. Fenced code blocks are syntax-highlighted
+   automatically (Rouge).
+3. If the post ships files, put them under `samples/<post-slug>/` and link to
+   them.
+4. Commit and push to `main`. The site rebuilds in about a minute; the home
+   page, archive, and RSS pick the post up automatically.
 
-The lessons encoded here
+`description` sets the meta description and share-card text — if omitted, the
+first paragraph is used instead, which is rarely what you want.
 
-* Deny beats allow, always. There is no "deny everything unlisted" - a catch-all deny eats your allowlist. Default-ask mode plus a good deny list is the realistic target.
-* Rules match literal command text, not resolved paths: relative scopes are escapable (block ".."), bare folders need explicit denies, and flags break anchored allows.
-* Pinned full script paths admit arguments without admitting other scripts.
-* Filesystem tools are harness-confined to the project workspace; the shell is not. The deny list is the shell's only fence.
-* Malformed JSON silently disables the entire ruleset. Validate after every edit.
+## Samples
 
-Usage
+- `samples/lumo-code-permissions/` — Linux and Windows `permissions.json`
+  starting points for Lumo Code.
+- `samples/claude-code-permissions/` — equivalent Claude Code settings files
+  (untested; treat as a starting point).
 
-Copy the sample for your OS to ~/.lumo/permissions.json (Linux) or %USERPROFILE%.lumo\permissions.json (Windows), edit the YOURUSER placeholders, validate the JSON, and restart Lumo Code.
+## Local preview
 
-No warranty. Test against your own setup before trusting it - that is the whole point of the exercise.
+```sh
+bundle exec jekyll serve   # or: jekyll serve
+```
+
+## Licence
+
+No warranty. Test any configuration against your own setup before trusting
+it — that is the whole point of the exercise.

@@ -3,7 +3,7 @@ layout: post
 title: "Lumo Code Permissions: What Works, With Samples"
 date: 2026-12-20
 description: "What I learned attacking Lumo Code's permissions.json: rules match text, not paths; deny beats allow; and eight guidelines for a strong permissions file, with Linux and Windows samples."
-image: /lumo-permissions-thumbnail.jpg
+image: /assets/img/lumo-permissions-thumbnail.jpg
 author: Short Leash
 redirect_from:
   - /linkedin-post-lumo-permissions-security.html
@@ -17,8 +17,8 @@ I, however, wasn't going to let this go. AIs can go from genius to "unhinged cat
 
 This is probably already well known to many, but it was only after some manual testing and several rounds of back and forth with Lumo that it finally became clear to me: the key to the permissions file is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately, the AI loves it, so with that new insight, we figured out some basic guidelines for creating a strong permission file that will keep your AI on a short leash and prevent over privileged access. Along with these guidelines I thought it would be helpful to provide some sample perm files for Windows and Linux:
 
-- Linux: [sample-permissions-linux.json](https://github.com/shortleashai/lumo-permissions-samples/blob/main/sample-permissions-linux.json)
-- Windows: [sample-permissions-windows.json](https://github.com/shortleashai/lumo-permissions-samples/blob/main/sample-permissions-windows.json)
+- Linux: [sample-permissions-linux.json](https://github.com/shortleashai/securityfirstai.org/blob/main/samples/lumo-code-permissions/linux.json)
+- Windows: [sample-permissions-windows.json](https://github.com/shortleashai/securityfirstai.org/blob/main/samples/lumo-code-permissions/windows.json)
 
 
 Guidelines for a permissions.json file:
@@ -45,5 +45,5 @@ Based on my read of the Claude Code permissions documentation, these guidelines 
 
 Since Claude Code's permission syntax is close to Lumo's, we also wrote equivalent sample files for it. These are untested, so treat them as a starting point rather than a proven configuration, and feedback is welcome:
 
-- Linux: [sample-claude-permissions-linux.json](https://github.com/shortleashai/lumo-permissions-samples/blob/main/sample-claude-permissions-linux.json)
-- Windows: [sample-claude-permissions-windows.json](https://github.com/shortleashai/lumo-permissions-samples/blob/main/sample-claude-permissions-windows.json)
+- Linux: [sample-claude-permissions-linux.json](https://github.com/shortleashai/securityfirstai.org/blob/main/samples/claude-code-permissions/linux.json)
+- Windows: [sample-claude-permissions-windows.json](https://github.com/shortleashai/securityfirstai.org/blob/main/samples/claude-code-permissions/windows.json)

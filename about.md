@@ -16,7 +16,7 @@ permalink: /about/
 
 <h2>The code</h2>
 
-<p>Every post ships with tested sample files in the companion repo: <a href="https://github.com/shortleashai/lumo-permissions-samples">github.com/shortleashai/lumo-permissions-samples</a>.</p>
+<p>Every post ships with tested sample files in the companion repo: <a href="https://github.com/shortleashai/securityfirstai.org">github.com/shortleashai/securityfirstai.org</a>.</p>
 
 <h2>Contact</h2>
 
