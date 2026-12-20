@@ -14,18 +14,22 @@ How to manage https://securityfirstai.org — written to be actionable without c
 - **Account:** GitHub username `shortleashai` (display name SecurityFirstAI). Renamed twice; old usernames `GlyndenOpSec`, `SecurtyFirstAI`.
 - **HTTPS:** enforced. `http://` 301s to `https://`.
 
+**Repo:** `shortleashai/securityfirstai.org` (renamed from lumo-permissions-samples; old URLs redirect). Local checkout folder may still be called lumo-permissions-samples.
+
 ## Structure
 
 ```
 _config.yml          site title/desc/url; permalink: /posts/:slug/
-_layouts/default.html  shell: header (Posts/About/GitHub), footer, favicon, og:image, rss link
-_layouts/post.html     post page: h1, byline (author + reading time), post-footer links
-index.html             home: loops site.posts, auto-lists (no manual index edits needed)
+_layouts/default.html  shell: header (Posts/Archive/About/GitHub), footer, favicon, og:image, rss link
+_layouts/post.html     post page: h1, byline (author + reading time), post-footer links, giscus comments
+index.html             home: hero + auto-list of site.posts with per-post thumbnails
+archive.md             /archive/ — year-grouped timeline, oldest first, auto
 _posts/                YYYY-MM-DD-slug.md = one post, published at /posts/slug/
 about.md               /about/
 404.html               custom not-found
 assets/css/style.css   all styling; CSS vars, light+dark via prefers-color-scheme
-assets/img/favicon.svg
+assets/img/favicon.svg, lumo-permissions-thumbnail.jpg
+samples/<topic>/   downloadable files that belong to a post
 CNAME                  securityfirstai.org
 ```
 
@@ -72,6 +76,7 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
 
 ## Known quirks
 
-- Post images live at repo root (thumbnail jpg) — referenced as /lumo-...jpg.
-- The LinkedIn article text also lives in _posts; the repo README describes the
-  sample files, not the blog. Keep the two audiences in mind when editing.
+- Post images live in assets/img (thumbnail jpg), referenced as /assets/img/lumo-...jpg in post front matter (image:).
+- Samples live under samples/<topic>/, linked from the post body by full GitHub URL.
+- The repo README now describes the site; the sample files are in samples/.
+- The checkout folder may still be named lumo-permissions-samples locally — git doesn't care.
