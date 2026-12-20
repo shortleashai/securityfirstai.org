@@ -2,14 +2,11 @@
 layout: default
 ---
 <section class="hero">
-  <img src="/lumo-permissions-thumbnail.jpg" alt="Security First AI" width="104" height="104">
-  <div>
-    <h1>Security First AI</h1>
-    <p>Notes on AI agent security, permissions, and the tools I break on purpose.</p>
-    <p class="hero-links">
-      <a href="/feed.xml">RSS</a><span class="dot">&middot;</span><a href="/about/">About</a><span class="dot">&middot;</span><a href="https://github.com/shortleashai/lumo-permissions-samples">GitHub</a>
-    </p>
-  </div>
+  <h1>Security First AI</h1>
+  <p>Notes on AI agent security, permissions, and the tools I break on purpose.</p>
+  <p class="hero-links">
+    <a href="/feed.xml">RSS</a><span class="dot">&middot;</span><a href="/archive/">Archive</a><span class="dot">&middot;</span><a href="/about/">About</a><span class="dot">&middot;</span><a href="https://github.com/shortleashai/lumo-permissions-samples">GitHub</a>
+  </p>
 </section>
 
 <div class="latest-label">Latest</div>
@@ -17,9 +14,12 @@ layout: default
 <section class="post-list">
 {% for post in site.posts %}
   <article class="post-item">
+    {% if post.image %}<a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img class="post-thumb" src="{{ post.image }}" alt="" width="72" height="72"></a>{% endif %}
+    <div class="post-item-body">
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
     <p class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
     {% if post.excerpt %}<p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 220 }}</p>{% endif %}
+    </div>
   </article>
 {% endfor %}
 </section>

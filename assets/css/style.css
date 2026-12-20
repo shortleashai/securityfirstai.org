@@ -60,6 +60,40 @@ main { padding: 40px 0 60px; }
 .hero-links a:hover { text-decoration: underline; }
 .hero-links .dot { color: var(--muted); margin: 0 8px; }
 
+/* --- post thumbnails (belong to articles, not the masthead) --- */
+.post-item { display: flex; gap: 16px; }
+.post-item-body { flex: 1; min-width: 0; }
+.post-thumb {
+  flex: 0 0 auto;
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  object-fit: cover;
+  margin-top: 4px;
+}
+
+/* --- archive / timeline --- */
+.archive-year { font-size: 1.1rem; margin: 32px 0 8px; color: var(--muted); }
+.archive-list { list-style: none; padding: 0; margin: 0; }
+.archive-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  border-top: 1px solid var(--border);
+}
+.archive-date {
+  flex: 0 0 52px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+}
+.archive-list a { color: var(--fg); text-decoration: none; }
+.archive-list a:hover { color: var(--accent); }
+.archive-thumb { border-radius: 5px; border: 1px solid var(--border); margin-left: auto; }
+.archive-intro { color: var(--muted); margin: 0 0 8px; }
+
 .latest-label {
   margin: 44px 0 0;
   font-size: 0.8rem;
