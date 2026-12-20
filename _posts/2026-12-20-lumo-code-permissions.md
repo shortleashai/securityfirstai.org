@@ -2,6 +2,9 @@
 layout: post
 title: "Lumo Code Permissions: What Works, With Samples"
 date: 2026-12-20
+description: "What I learned attacking Lumo Code's permissions.json: rules match text, not paths; deny beats allow; and eight guidelines for a strong permissions file, with Linux and Windows samples."
+image: /lumo-permissions-thumbnail.jpg
+author: Short Leash
 redirect_from:
   - /linkedin-post-lumo-permissions-security.html
 ---
