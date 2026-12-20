@@ -1,0 +1,25 @@
+For those who don't know, Proton is a true security-first tech company. Every product they offer is end-to-end encrypted and most if not all of the client-end applications are open source. I'm not sponsored or affiliated in any way (wish I was!), but I am a big fan and have been a subscriber for a long time, probably 10 years now.
+
+All that is just a preface to show something that I recently learned using their latest end-to-end encrypted product: Lumo Code. It's fashioned in a similar manner as Claude Code. Like Claude Code it has a fine-grained permissions feature. Personally, I've found these configurations to be at least initially opaque, but I can be a little slow sometimes. In any case, the AIs were not much help either. Lumo Code uses a permissions.json file, and I asked the AI to make a sample perm file that would limit the model to only specific bash commands, specific tools, and only in specific folders. It tried to follow the officially published documentation. It didn't work at all, so I knew we’d have to meticulously follow a process of trial and error to figure the perm file and secure my AI.
+
+This is probably already obvious to many, but after a few tests, it was finally clear to me that the key to the file is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately the AI loves its, so with that new insight, we figured out some basic guidelines for creating a strong permission file to keep your AI on a short leash to prevent over privileged access. Along with these guidelines we also created a couple sample perm files for Linux and Windows.
+
+Guidelines for a permissions.json file:
+
+1. Rules match text, not paths. 'ls ./..' passes a rule written for "this folder". Anchor allows to absolute paths, and deny any command containing '..'.
+
+2. Deny beats allow. A blanket deny blocks your own allow list. There is no default-deny in Lumo, so use default-ask plus a deny list.
+
+3. Pin full executable paths, not just folders. Flags break anchored allows, and a bare folder name needs an explicit deny.
+
+   Example: '/usr/bin/git status' admits that script only, but '/usr/bin/git*' admits any binary starting with 'git', so pin the exact path and avoid wildcards.
+
+4. Bash command arguments are tricky. Arguments are part of the matched string, so 'script.sh*' would also pass 'script.sh.different-script-entirely.sh'. Adding a space before the wildcard like this, 'script.sh *' anchors the wildcard to the argument position. It will pass any argument and is obviously not foolproof in preventing malicious file execution but it helps a little. Alternatively, just pin the specific flags that you want, and use deny patterns like '* *..*' to catch the argument forms you never want to see.
+
+5. A malformed file fails silently. Invalid JSON disables the entire ruleset and reverts to prompting for everything. Validate after every edit.
+
+6. Confinement differs by tool. Filesystem tools for example are already confined by the harness. The shell is confined only by your defined rules.
+
+7. Harness modes override rules only in the greater security direction. Read-only blocks allowed commands, for example, but never-ask does not weaken denies.
+
+8. Test your own perm config before trusting it.
