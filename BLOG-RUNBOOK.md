@@ -57,7 +57,7 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
 
 - Analytics: Cloudflare Web Analytics (free, cookieless) — snippet in default.html.
 - Comments: giscus via GitHub Discussions.
-- Code highlighting is available via krogue/rouge with ``` fenced blocks.
+- Code highlighting works out of the box via Rouge (Jekyll default) with ``` fenced blocks.
 - The old URL /linkedin-post-lumo-permissions-security.html redirects via
   jekyll-redirect-from. If that plugin is dropped, keep a manual redirect page.
 - If renaming the GitHub account again: update remote URL, links in _posts and
