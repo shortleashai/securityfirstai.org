@@ -2,6 +2,21 @@ Lumo Code Permissions Samples
 
 Hardening samples for the Lumo Code agent harness, distilled from a full-day security drill: we attacked our own permissions.json to map exactly where the walls hold and where they don't.
 
+Claude Code equivalents
+
+The same rules restated for Claude Code, whose rules live in the 'permissions' key of a settings file (project, local, or user level) rather than a standalone permissions.json. Claude Code settings files are strict JSON with no comments, so these files carry none.
+
+* sample-claude-permissions-linux.json   - Claude Code settings for the average Linux user
+* sample-claude-permissions-windows.json - Claude Code settings for the average Windows user
+
+Claude Code differences from Lumo Code:
+
+* Deny rules hold in every mode, including bypassPermissions.
+* bypassPermissions skips prompts and ignores allow rules; there is no comparable loosening mode in Lumo.
+* dontAsk mode denies anything that would prompt, which is effectively default-deny.
+* Read and Edit rules are path-based (gitignore syntax), while Bash rules match command text as in Lumo.
+* The settings file is strict JSON: a typo is reported as a Settings Error at startup rather than silently disabling the rules.
+
 Contents
 
 * sample-permissions-linux.json   - starter permissions for the average Linux user
