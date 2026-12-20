@@ -4,8 +4,8 @@ All that is just a preface to show something that I recently learned using their
 
 This is probably already obvious to many, but after a few tests, it was finally clear to me that the key to the permissions is simple text matching. Under the hood, it's probably some kind of regex thing, but lord knows I hate regex. Fortunately the AI loves its, so with that new insight, we figured out some basic guidelines for creating a strong permission file to keep your AI on a short leash to prevent over privileged access. Along with these guidelines we also created a couple sample perm files for Linux and Windows:
 
-- Linux: https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-linux.json
-- Windows: https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-windows.json
+- Linux: [sample-permissions-linux.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-linux.json)
+- Windows: [sample-permissions-windows.json](https://github.com/GlyndenOpSec/lumo-permissions-samples/blob/main/sample-permissions-windows.json)
 
 Guidelines for a permissions.json file:
 
