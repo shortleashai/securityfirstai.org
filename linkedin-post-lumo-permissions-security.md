@@ -30,7 +30,7 @@ Guidelines for a permissions.json file:
 
 8. Test your own perm config before trusting it.
 
-Based on my read of the Claude Code permissions documentation, these guidelines translate over well. The main differences are that Claude Code's rules live under a 'permissions' key in a settings file (project, local, or user level) rather than in a separate permissions.json file, and that Claude Code has modes that loosen the rules. bypassPermissions mode, however, allows everything that is not explicitly denied, regardless of the allow rules. Deny rules still apply in every mode, though I have not verified that myself.
+Based on my read of the Claude Code permissions documentation, these guidelines translate over well, but I haven't tested it yet. The main differences seem to be that Claude Code's rules live under a 'permissions' key in a settings file (project, local, or user level) rather than in a separate permissions.json file, and that Claude Code has modes that can actually loosen the rules. For example, bypassPermissions mode, allows everything that is not explicitly denied. Deny rules, however, still apply in every mode.
 
 Since Claude Code's permission syntax is close to Lumo's, we also wrote equivalent sample files for it. These are untested, so treat them as a starting point rather than a proven configuration, and feedback is welcome:
 
