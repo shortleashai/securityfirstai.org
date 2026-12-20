@@ -2,6 +2,12 @@ title: Security First AI
 description: Notes on AI agent security, permissions, and the tools I break on purpose.
 url: https://securityfirstai.org
 baseurl: ""
-theme: minima
 markdown: kramdown
-show_excerpts: true
+
+permalink: /posts/:slug/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from

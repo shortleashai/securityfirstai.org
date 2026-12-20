@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>Security First AI</h1>
+  <p>Notes on AI agent security, permissions, and the tools I break on purpose.</p>
+</section>
+
+<section class="post-list">
+{% for post in site.posts %}
+  <article class="post-item">
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <p class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+    {% if post.excerpt %}<p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 220 }}</p>{% endif %}
+  </article>
+{% endfor %}
+</section>

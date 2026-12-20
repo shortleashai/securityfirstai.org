@@ -2,6 +2,8 @@
 layout: post
 title: "Lumo Code Permissions: What Works, With Samples"
 date: 2026-12-20
+redirect_from:
+  - /linkedin-post-lumo-permissions-security.html
 ---
 
 For those who don't know, Proton is a true security-first tech company. They design their products around end-to-end encrypted and most, if not all, of the client-end applications are open source. I'm not sponsored or affiliated in any way (I wish I was. If anyone from Proton sees this-call me!), but I am a big fan and have been a subscriber for a long time, probably 10 years now...
