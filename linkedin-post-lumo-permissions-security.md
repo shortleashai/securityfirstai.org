@@ -22,7 +22,7 @@ Guidelines for a permissions.json file:
 
 4. Bash command arguments are tricky. Arguments are part of the matched string, so 'script.sh*' would also pass 'script.sh.different-script-entirely.sh'. Adding a space before the wildcard like this, 'script.sh *' anchors the wildcard to the argument position. It will pass any argument and is obviously not foolproof in preventing malicious file execution but it helps a little. Alternatively, just pin the specific flags that you want, and use deny patterns like '* *..*' to catch the argument forms you never want to see.
 
-5. A malformed file fails silently. Invalid JSON disables the entire ruleset and reverts to prompting for everything. Validate after every edit.
+5. A malformed file fails silently. Invalid JSON seemed to disabled the entire ruleset and reverts to prompting for everything, so validate every edit.
 
 6. Confinement differs by tool. Filesystem tools for example are already confined by the harness. The shell is confined only by your defined rules.
 
