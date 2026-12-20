@@ -39,8 +39,42 @@ body {
 
 main { padding: 40px 0 60px; }
 
-.intro h1 { font-size: 1.9rem; margin: 0 0 6px; letter-spacing: -0.02em; }
-.intro p { color: var(--muted); margin: 0 0 32px; }
+/* --- hero: distinct, editorial, unmistakably a blog --- */
+.hero {
+  padding: 40px 0 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 26px;
+}
+.hero img {
+  width: 104px;
+  height: 104px;
+  border-radius: 18px;
+  flex: 0 0 auto;
+  border: 1px solid var(--border);
+}
+.hero h1 { font-size: 2.2rem; margin: 4px 0 6px; letter-spacing: -0.03em; }
+.hero p { color: var(--muted); margin: 0 0 10px; font-size: 1.05rem; }
+.hero-links { font-size: 0.95rem; }
+.hero-links a { color: var(--accent); text-decoration: none; }
+.hero-links a:hover { text-decoration: underline; }
+.hero-links .dot { color: var(--muted); margin: 0 8px; }
+
+.latest-label {
+  margin: 44px 0 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.list-heading {
+  font-size: 1.05rem;
+  color: var(--muted);
+  font-weight: 400;
+  margin: 36px 0 0;
+}
 
 .post-item { padding: 20px 0; border-top: 1px solid var(--border); }
 .post-item h2 { font-size: 1.25rem; margin: 0 0 4px; }
