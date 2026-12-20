@@ -56,8 +56,12 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
 ## Pending / next ideas
 
 - Analytics: Cloudflare Web Analytics (free, cookieless) — snippet in default.html.
-- Comments: giscus via GitHub Discussions.
 - Code highlighting works out of the box via Rouge (Jekyll default) with ``` fenced blocks.
+- Comments are live on post pages via giscus (GitHub Discussions, "General"
+  category, repo-id R_kgDOWaUX_A, category-id DIC_kwDOWaUX_M4DN8An, mapped by
+  pathname, theme follows preferred_color_scheme). Config lives in
+  _layouts/post.html. If the repo is renamed, update data-repo there and
+  reinstall/verify the giscus GitHub app on the new name.
 - The old URL /linkedin-post-lumo-permissions-security.html redirects via
   jekyll-redirect-from. If that plugin is dropped, keep a manual redirect page.
 - If renaming the GitHub account again: update remote URL, links in _posts and
