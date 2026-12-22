@@ -10,6 +10,11 @@ layout: default
       {% assign words = content | number_of_words %}
       {% unless page.reading_time == false %} &middot; {% if words < 270 %}1 min read{% else %}{{ words | divided_by: 200 | plus: 1 }} min read{% endif %}{% endunless %}
     </p>
+    {% if page.tags.size > 0 %}
+    <ul class="tags">
+      {% for tag in page.tags %}<li><a class="tag" href="{{ '/archive/' | relative_url }}?topic={{ tag | slugify }}">{{ tag }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
   </header>
   <div class="post-content">
     {{ content }}
@@ -19,6 +24,22 @@ layout: default
     &middot;
     <a href="https://github.com/shortleashai/securityfirstai.org">Sample files on GitHub</a>
   </footer>
+
+  {% assign related = site.posts | where_exp: "p", "p.url != page.url" %}
+  {% if related.size > 0 %}
+  <section class="read-next">
+    <h2>More from the blog</h2>
+    <div class="read-next-grid">
+      {% for p in related limit: 2 %}
+      <a class="read-next-card" href="{{ p.url | relative_url }}">
+        <span class="post-meta"><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%B %-d, %Y" }}</time></span>
+        <strong>{{ p.title }}</strong>
+        {% if p.description %}<p>{{ p.description | truncate: 110 }}</p>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
 
   <section class="comments">
     <script src="https://giscus.app/client.js"

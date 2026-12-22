@@ -5,6 +5,7 @@ date: 2026-12-20
 description: "What I learned attacking Lumo Code's permissions.json: rules match text, not paths; deny beats allow; and eight guidelines for a strong permissions file, with Linux and Windows samples."
 image: /assets/img/lumo-permissions-thumbnail.jpg
 author: Short Leash
+tags: [AI Agents, Permissions, Lumo Code, Claude Code]
 redirect_from:
   - /linkedin-post-lumo-permissions-security.html
 ---
