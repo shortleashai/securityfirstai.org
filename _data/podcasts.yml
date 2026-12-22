@@ -38,8 +38,3 @@
   description: "Steve Gibson & Leo Laporte's technical deep dive (since 2005); ~100 min weekly on vulnerabilities and protocols."
   feed: https://feeds.twit.tv/sn.xml
 
-- name: Malicious Life
-  url: https://redcircle.com/shows/malicious-life
-  image: /assets/img/podcasts/malicious-life.jpg
-  description: "Ran Levi explores historical cyberattacks as mini-documentaries with first-hand hacker interviews."
-  feed: https://feeds.redcircle.com/597cfd00-b29a-49c6-9622-03c8decfc35f
