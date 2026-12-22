@@ -1,0 +1,45 @@
+# Podcasts listed on /podcasts/ — add an entry by copying a block.
+# Fields:
+#   name        display title (links to the podcast home page)
+#   url         podcast home page
+#   image       square cover art, 300x300, under /assets/img/podcasts/
+#   description one or two sentences
+#   feed        RSS feed URL — used by scripts/update_podcasts.py to find the
+#               most recent episode (runs daily via .github/workflows/podcasts.yml)
+# Order = display order, top to bottom.
+
+- name: Smashing Security
+  url: https://www.smashingsecurity.com
+  image: /assets/img/podcasts/smashing-security.jpg
+  description: "Graham Cluley's weekly show blending humor with hacking stories; won \"Best Security Podcast\" in 2018–2019."
+  feed: https://feeds.redcircle.com/c478d684-038f-4b13-8507-bc32af486a2c
+
+- name: Darknet Diaries
+  url: https://darknetdiaries.com
+  image: /assets/img/podcasts/darknet-diaries.jpg
+  description: "Jack Rhysider's narrative-driven true stories of cybercrime; 4.8★ from 33K+ reviews, bi-weekly episodes (60–90 min)."
+  feed: https://podcast.darknetdiaries.com
+
+- name: CyberWire Daily
+  url: https://thecyberwire.com/podcasts/daily-podcast
+  image: /assets/img/podcasts/cyberwire-daily.jpg
+  description: "Dave Bittner's weekday news digest (~20–30 min) with expert interviews; rated 4.8/5 on Apple."
+  feed: https://rss.pdrl.fm/85df76/feeds.megaphone.fm/cyberwire-daily-podcast
+
+- name: Risky Business
+  url: https://risky.biz
+  image: /assets/img/podcasts/risky-business.jpg
+  description: "Patrick Gray & Adam Boileau's weekly hour of sharp news analysis and interviews for practitioners."
+  feed: https://risky.biz/feeds/risky-business/
+
+- name: Security Now
+  url: https://twit.tv/shows/security-now
+  image: /assets/img/podcasts/security-now.jpg
+  description: "Steve Gibson & Leo Laporte's technical deep dive (since 2005); ~100 min weekly on vulnerabilities and protocols."
+  feed: https://feeds.twit.tv/sn.xml
+
+- name: Malicious Life
+  url: https://redcircle.com/shows/malicious-life
+  image: /assets/img/podcasts/malicious-life.jpg
+  description: "Ran Levi explores historical cyberattacks as mini-documentaries with first-hand hacker interviews."
+  feed: https://feeds.redcircle.com/597cfd00-b29a-49c6-9622-03c8decfc35f
