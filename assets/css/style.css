@@ -95,7 +95,7 @@ main.wrap { padding: 40px 24px 80px; }
 .site-title {
   font-family: var(--serif);
   font-weight: 600;
-  font-size: 1.6rem;
+  font-size: 2.0rem;
   color: var(--fg);
   text-decoration: none;
   letter-spacing: -0.015em;
