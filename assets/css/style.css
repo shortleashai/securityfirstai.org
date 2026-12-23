@@ -87,7 +87,7 @@ a:hover { color: var(--accent); }
 
 .wrap { max-width: var(--content-width); margin: 0 auto; padding: 0 24px; }
 
-main.wrap { padding: 72px 24px 80px; }
+main.wrap { padding: 40px 24px 80px; }
 
 /* ---------- Site chrome ---------- */
 .site-header { border-bottom: 1px solid var(--border); padding: 18px 0; }
@@ -95,7 +95,7 @@ main.wrap { padding: 72px 24px 80px; }
 .site-title {
   font-family: var(--serif);
   font-weight: 600;
-  font-size: 1.15rem;
+  font-size: 1.35rem;
   color: var(--fg);
   text-decoration: none;
   letter-spacing: -0.01em;
@@ -116,7 +116,7 @@ main.wrap { padding: 72px 24px 80px; }
 
 /* ---------- Page heading (shared by every page) ---------- */
 .page-head { margin: 0 0 44px; }
-.page-head .eyebrow {
+.eyebrow {
   font-family: var(--sans);
   font-size: 0.72rem;
   font-weight: 600;
@@ -384,7 +384,7 @@ figure.highlight pre { background: none; padding: 0; margin: 0; }
 /* ---------- Small screens ---------- */
 @media (max-width: 520px) {
   .wrap { padding: 0 18px; }
-  main.wrap { padding: 44px 18px 56px; }
+  main.wrap { padding: 28px 18px 56px; }
   .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 6px; }
   .podcast-card { gap: 14px; padding: 14px; }
   .podcast-art img { width: 72px; height: 72px; border-radius: 10px; }

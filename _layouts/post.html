@@ -3,6 +3,7 @@ layout: default
 ---
 <article class="post">
   <header class="post-header">
+    <p class="eyebrow">Blog</p>
     <h1>{{ page.title }}</h1>
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
@@ -20,7 +21,7 @@ layout: default
     {{ content }}
   </div>
   <footer class="post-footer">
-    <a href="{{ '/' | relative_url }}">&larr; Back to posts</a>
+    <a href="{{ '/' | relative_url }}">&larr; Back to the blog</a>
     &middot;
     <a href="https://github.com/shortleashai/securityfirstai.org">Sample files on GitHub</a>
   </footer>
