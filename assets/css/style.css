@@ -95,10 +95,10 @@ main.wrap { padding: 40px 24px 80px; }
 .site-title {
   font-family: var(--serif);
   font-weight: 600;
-  font-size: 1.35rem;
+  font-size: 1.6rem;
   color: var(--fg);
   text-decoration: none;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
   white-space: nowrap;
 }
 .site-nav { display: flex; flex-wrap: wrap; gap: 0 18px; }

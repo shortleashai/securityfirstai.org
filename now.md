@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Now
+title: Current Activities
 eyebrow: Now
 lede: A few things taking up my time and attention lately. Last updated December 2026.
 permalink: /now/

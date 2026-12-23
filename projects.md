@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Projects
+title: Active AI Security Research and Development
 eyebrow: Projects
 lede: Small things I build on my own time.
 permalink: /projects/
