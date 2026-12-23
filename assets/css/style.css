@@ -87,7 +87,7 @@ a:hover { color: var(--accent); }
 
 .wrap { max-width: var(--content-width); margin: 0 auto; padding: 0 24px; }
 
-main { padding: 56px 0 72px; }
+main { padding: 72px 0 80px; }
 
 /* ---------- Site chrome ---------- */
 .site-header { border-bottom: 1px solid var(--border); padding: 18px 0; }
@@ -115,7 +115,7 @@ main { padding: 56px 0 72px; }
 .site-footer a { color: var(--muted); }
 
 /* ---------- Page heading (shared by every page) ---------- */
-.page-head { margin: 0 0 36px; }
+.page-head { margin: 0 0 44px; }
 .page-head .eyebrow {
   font-family: var(--sans);
   font-size: 0.72rem;
@@ -123,15 +123,15 @@ main { padding: 56px 0 72px; }
   text-transform: uppercase;
   letter-spacing: 0.13em;
   color: var(--accent);
-  margin: 0 0 12px;
+  margin: 0 0 16px;
 }
 .page-head h1 {
   font-family: var(--serif);
   font-weight: 600;
   font-size: var(--fs-h1);
-  line-height: 1.12;
+  line-height: 1.18;
   letter-spacing: -0.025em;
-  margin: 0 0 12px;
+  margin: 0 0 16px;
   text-wrap: balance;
 }
 .page-head .lede {
@@ -162,14 +162,14 @@ main { padding: 56px 0 72px; }
 .prose hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0; }
 
 /* ---------- Home: hero ---------- */
-.hero { margin: 0 0 8px; }
+.hero { margin: 0 0 12px; }
 .hero h1 {
   font-family: var(--serif);
   font-weight: 600;
   font-size: clamp(2.1rem, 5vw, 2.7rem);
-  line-height: 1.08;
+  line-height: 1.16;
   letter-spacing: -0.03em;
-  margin: 0 0 10px;
+  margin: 0 0 14px;
 }
 .hero p { color: var(--muted); font-family: var(--serif); font-size: var(--fs-lede); margin: 0 0 10px; }
 .hero .hero-links { font-family: var(--sans); font-size: var(--fs-ui); margin-bottom: 0; }
@@ -254,14 +254,14 @@ main { padding: 56px 0 72px; }
 .archive-thumb { border-radius: 5px; border: 1px solid var(--border); margin-left: auto; }
 
 /* ---------- Post page ---------- */
-.post-header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 32px; }
+.post-header { border-bottom: 1px solid var(--border); padding-bottom: 22px; margin-bottom: 36px; }
 .post-header h1 {
   font-family: var(--serif);
   font-weight: 600;
   font-size: var(--fs-h1);
-  line-height: 1.12;
+  line-height: 1.18;
   letter-spacing: -0.025em;
-  margin: 0 0 12px;
+  margin: 0 0 14px;
   text-wrap: balance;
 }
 .post-header .post-meta { font-size: 0.9rem; margin: 0; }
@@ -384,7 +384,7 @@ figure.highlight pre { background: none; padding: 0; margin: 0; }
 /* ---------- Small screens ---------- */
 @media (max-width: 520px) {
   .wrap { padding: 0 18px; }
-  main { padding: 36px 0 56px; }
+  main { padding: 44px 0 56px; }
   .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 6px; }
   .podcast-card { gap: 14px; padding: 14px; }
   .podcast-art img { width: 72px; height: 72px; border-radius: 10px; }
