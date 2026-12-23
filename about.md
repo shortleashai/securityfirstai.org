@@ -20,4 +20,13 @@ Every post ships with tested sample files in the companion repo: [github.com/sho
 
 ## Contact
 
-Feedback is welcome, especially on the untested Claude Code samples: open an issue in the repo or comment on the post.
+Feedback is welcome, especially on the untested Claude Code samples: open an issue in the repo or comment on the post. Everything else goes through the [contact page](/contact/).
+
+## Support the work
+
+Everything here is free and stays free. If a post or a Chat Pack saved you time, you can buy me a coffee on Patreon:
+
+**[☕ Support Security First AI on Patreon](https://www.patreon.com/YOUR-PATREON-HANDLE)**
+
+Tips are voluntary and cover hosting and the time that goes into testing configurations and writing the packs. Early access to new Chat Packs is available for Patreon members.
+
