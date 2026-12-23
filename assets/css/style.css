@@ -402,3 +402,53 @@ figure.highlight pre { background: none; padding: 0; margin: 0; }
   .podcast-card { gap: 14px; padding: 14px; }
   .podcast-art img { width: 72px; height: 72px; border-radius: 10px; }
 }
+
+/* ---------- Contact: terminal form ---------- */
+.contact-term {
+  background: #0c0f14;
+  color: #c8d3e0;
+  border: 1px solid #2a313c;
+  border-radius: 12px;
+  padding: 34px 30px 40px;
+  font-family: var(--mono);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 8px 0 40px;
+}
+.ct-crumb { color: #6b7785; font-size: 0.82rem; margin: 0 0 8px; font-family: var(--mono); }
+.ct-cmd { font-size: 1.45rem; font-weight: 600; color: #e6edf5; margin: 0 0 4px; font-family: var(--mono); }
+.ct-dim { color: #6b7785; margin: 0 0 20px; }
+.ct-rule { border: 0; border-top: 1px solid #1e2630; margin: 20px 0; }
+.contact-term form { max-width: 640px; }
+.ct-field { margin: 0 0 18px; }
+.ct-label { display: block; color: #9fb1c6; font-size: 0.82rem; margin-bottom: 6px; font-family: var(--mono); }
+.ct-label::before { content: "› "; color: #69d18c; }
+.contact-term input[type="email"], .contact-term input[type="text"], .contact-term textarea {
+  width: 100%; font-family: var(--mono); font-size: 0.9rem;
+  background: #11161d; border: 1px solid #26303c; border-radius: 6px;
+  color: #e6edf5; padding: 10px 12px; outline: none;
+}
+.contact-term input:focus, .contact-term textarea:focus { border-color: #1f6feb; box-shadow: 0 0 0 2px rgba(31,111,235,.25); }
+.contact-term textarea { min-height: 128px; resize: vertical; }
+.contact-term input::placeholder, .contact-term textarea::placeholder { color: #5b6877; }
+.ct-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.ct-chip {
+  font: inherit; font-size: 0.82rem; background: transparent; color: #9fb1c6;
+  border: 1px solid #26303c; border-radius: 4px; padding: 6px 11px; cursor: pointer;
+}
+.ct-chip:hover { border-color: #3b4a5c; color: #c8d3e0; }
+.ct-chip.on { border-color: #69d18c; color: #69d18c; background: rgba(105,209,140,.08); }
+.ct-subject {
+  background: #11161d; border: 1px dashed #26303c; border-radius: 6px;
+  padding: 10px 12px; font-size: 0.82rem; margin: 0 0 18px; word-break: break-word;
+}
+.ct-k { color: #6b7785; }
+.ct-v { color: #69d18c; }
+.ct-send { font: inherit; font-weight: 600; background: #1f6feb; color: #fff; border: 0; border-radius: 6px; padding: 11px 20px; cursor: pointer; }
+.ct-send:hover { background: #2b7bf5; }
+.ct-fine { font-size: 0.78rem; color: #6b7785; margin-top: 14px; }
+.ct-hp { position: absolute; left: -9999px; height: 1px; width: 1px; overflow: hidden; }
+@media (max-width: 640px) {
+  .contact-term { padding: 24px 18px 30px; font-size: 0.86rem; }
+  .ct-cmd { font-size: 1.15rem; }
+}

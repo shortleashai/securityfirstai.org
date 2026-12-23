@@ -1,30 +1,68 @@
 ---
 layout: page
 title: Contact
-eyebrow: Get in touch
-lede: Email, comments, or the issue tracker — pick whichever suits you.
+eyebrow: Contact
+lede: A terminal, a topic, a message. Goes straight to my inbox.
 permalink: /contact/
 ---
 
-## Email
+<div class="contact-term">
+  <p class="ct-crumb">~/contact</p>
+  <h2 class="ct-cmd">$ ./contact --new-message</h2>
+  <p class="ct-dim"># opens a message to the maintainer of securityfirstai.org</p>
 
-The most direct way: **[shortleashai@securityfirstai.org](mailto:shortleashai@securityfirstai.org)**.
+  <hr class="ct-rule">
 
-I read everything, and reply to most things — usually within a few days. Please put the post or project name in the subject line so it doesn't get lost.
+  <form action="https://api.web3forms.com/submit" method="POST" id="contact-form">
+    <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
+    <input type="hidden" name="subject" id="ct-subject" value="[Security disclosure] Message from the contact form">
+    <input type="hidden" name="from_name" value="securityfirstai.org contact form">
 
-## Find me elsewhere
+    <div class="ct-field">
+      <span class="ct-label">topic</span>
+      <div class="ct-chips" role="radiogroup" aria-label="Topic">
+        <button type="button" class="ct-chip on" role="radio" aria-checked="true" data-subject="Security disclosure">Security disclosure</button>
+        <button type="button" class="ct-chip" role="radio" aria-checked="false" data-subject="Correction">Correction</button>
+        <button type="button" class="ct-chip" role="radio" aria-checked="false" data-subject="Feedback">Feedback</button>
+        <button type="button" class="ct-chip" role="radio" aria-checked="false" data-subject="Post idea">Post idea</button>
+        <button type="button" class="ct-chip" role="radio" aria-checked="false" data-subject="Hello">Just saying hi</button>
+      </div>
+    </div>
 
-- **Comments** — every post has a comment thread at the bottom (GitHub Discussions). Ask there if the question is about a specific post; the answer helps the next reader too.
-- **GitHub issues** — bugs and corrections in the sample files belong in the [issue tracker](https://github.com/shortleashai/securityfirstai.org/issues).
-- **Pull requests** — welcome, especially corrections to the sample configurations.
+    <div class="ct-subject" aria-live="polite">
+      <span class="ct-k">subject:</span> <span class="ct-v" id="ct-subject-preview">[Security disclosure] Message from the contact form</span>
+    </div>
 
-## What to send
+    <div class="ct-field">
+      <label class="ct-label" for="ct-email">your email</label>
+      <input id="ct-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+    </div>
 
-- Corrections to a post or a test result that doesn't reproduce.
-- A configuration that held (or broke) in an interesting way.
-- Ideas for a post, a pack, or a permission to test.
+    <div class="ct-field">
+      <label class="ct-label" for="ct-message">message</label>
+      <textarea id="ct-message" name="message" placeholder="Which post or pack, and what's on your mind?" required></textarea>
+    </div>
 
-## What not to send
+    <input type="checkbox" name="botcheck" class="ct-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-- Security disclosures for someone else's product — report those to the vendor first.
-- Anything I can't act on: link drops, guest-post pitches, SEO offers.
+    <button class="ct-send" type="submit">→ send</button>
+    <p class="ct-fine"># sent through a third-party form service — no address is printed on this page.</p>
+  </form>
+</div>
+
+<script>
+  (function () {
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.ct-chip'));
+    var preview = document.getElementById('ct-subject-preview');
+    var hidden = document.getElementById('ct-subject');
+    function pick(chip) {
+      chips.forEach(function (c) { c.classList.remove('on'); c.setAttribute('aria-checked', 'false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-checked', 'true');
+      var s = '[' + chip.dataset.subject + '] Message from the contact form';
+      preview.textContent = s;
+      hidden.value = s;
+    }
+    chips.forEach(function (chip) { chip.addEventListener('click', function () { pick(chip); }); });
+  })();
+</script>
