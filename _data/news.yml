@@ -1,0 +1,39 @@
+# News sources listed on /news/ — add an entry by copying a block.
+# Fields:
+#   name        display title (links to the site home page)
+#   url         site home page
+#   image       square logo, 192x192, under /assets/img/news/
+#   description one or two sentences
+#   feed        RSS feed URL — used by scripts/update_news.py to find the
+#               headline article (runs daily via .github/workflows/news.yml)
+# Order = display order, top to bottom.
+
+- name: The Record
+  url: https://therecord.media
+  image: /assets/img/news/the-record.png
+  description: "Recorded Future News' daily reporting on cybercrime, nation-state threats, and the policy fights shaping security."
+  feed: https://therecord.media/feed
+
+- name: Krebs on Security
+  url: https://krebsonsecurity.com
+  image: /assets/img/news/krebs-on-security.png
+  description: "Brian Krebs' investigative reporting on breaches, fraud, and the criminal underground behind them."
+  feed: https://krebsonsecurity.com/feed/
+
+- name: CyberScoop
+  url: https://cyberscoop.com
+  image: /assets/img/news/cyberscoop.png
+  description: "Daily reporting on government cybersecurity, policy, and threat intelligence."
+  feed: https://cyberscoop.com/feed/
+
+- name: Dark Reading
+  url: https://www.darkreading.com
+  image: /assets/img/news/dark-reading.png
+  description: "Enterprise security news and analysis written for practitioners defending real networks."
+  feed: https://www.darkreading.com/rss.xml
+
+- name: Wired Security
+  url: https://www.wired.com/category/security/
+  image: /assets/img/news/wired-security.png
+  description: "WIRED's security desk: hacks, privacy, and the security of the AI systems everyone is now deploying."
+  feed: https://www.wired.com/feed/category/security/latest/rss
