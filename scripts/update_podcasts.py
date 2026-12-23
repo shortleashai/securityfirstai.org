@@ -99,3 +99,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# (push to this file or to _data/podcasts.yml triggers the daily workflow)
