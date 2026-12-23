@@ -4,8 +4,11 @@ title: Archive
 permalink: /archive/
 ---
 
-<h1>Archive</h1>
-<p class="archive-intro">Everything published here, oldest first. Pick a topic to narrow it down.</p>
+<header class="page-head">
+  <p class="eyebrow">Archive</p>
+  <h1>Everything published here</h1>
+  <p class="lede">Oldest first. Pick a topic to narrow it down.</p>
+</header>
 
 {% assign all_tags = "" | split: "" %}
 {% for post in site.posts %}{% for tag in post.tags %}{% assign t = tag | slugify %}{% unless all_tags contains t %}{% assign all_tags = all_tags | push: t %}{% endunless %}{% endfor %}{% endfor %}

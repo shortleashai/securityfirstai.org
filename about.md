@@ -1,23 +1,23 @@
 ---
-layout: default
+layout: page
 title: About
+eyebrow: Security First AI
+lede: Notes on AI agent security, permissions, and the tools I break on purpose.
 permalink: /about/
 ---
 
-<h1>About</h1>
+This is a blog about the security limits of the AI coding tools everyone is starting to run on their own machines. The first post took [Lumo Code's](/posts/lumo-code-permissions/) permissions.json apart over a day of deliberate testing; Claude Code equivalents followed.
 
-<p>Security First AI is a blog about the security limits of the AI coding tools everyone is starting to run on their own machines. The first post took Lumo Code's permissions.json apart over a day of deliberate testing; Claude Code equivalents followed.</p>
+The method here is simple: attack your own configuration before you trust it. Posts document what held, what didn't, and what a realistic configuration looks like afterwards.
 
-<p>The method here is simple: attack your own configuration before you trust it. Posts document what held, what didn't, and what a realistic configuration looks like afterwards.</p>
+## The author
 
-<h2>The author</h2>
+I'm a security-minded tinkerer who runs a self-hosted AI stack at home, long-time Proton subscriber, and habitual breaker of my own fences. Writing as **Short Leash**.
 
-<p>I'm a security-minded tinkerer who runs a self-hosted AI stack at home, long-time Proton subscriber, and habitual breaker of my own fences. Writing as <strong>Short Leash</strong>.</p>
+## The code
 
-<h2>The code</h2>
+Every post ships with tested sample files in the companion repo: [github.com/shortleashai/securityfirstai.org](https://github.com/shortleashai/securityfirstai.org).
 
-<p>Every post ships with tested sample files in the companion repo: <a href="https://github.com/shortleashai/securityfirstai.org">github.com/shortleashai/securityfirstai.org</a>.</p>
+## Contact
 
-<h2>Contact</h2>
-
-<p>Feedback is welcome, especially on the untested Claude Code samples: open an issue in the repo or comment on the post.</p>
+Feedback is welcome, especially on the untested Claude Code samples: open an issue in the repo or comment on the post.
