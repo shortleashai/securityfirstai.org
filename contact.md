@@ -14,7 +14,7 @@ permalink: /contact/
   <hr class="ct-rule">
 
   <form action="https://api.web3forms.com/submit" method="POST" id="contact-form">
-    <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
+    <input type="hidden" name="access_key" value="8a44d079-7411-4a10-94f1-dbf453aacf72">
     <input type="hidden" name="subject" id="ct-subject" value="[Security disclosure] Message from the contact form">
     <input type="hidden" name="from_name" value="securityfirstai.org contact form">
 
