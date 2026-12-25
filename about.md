@@ -24,9 +24,9 @@ Feedback is welcome, especially on the untested Claude Code samples: open an iss
 
 ## Support the work
 
-Everything here is free and stays free. If a post or a sample file saved you time, you can say thanks on Patreon:
+Everything here is free and stays free. If a post or a sample file saved you time, you can say thanks in either of two places:
 
-**[Support Security First AI on Patreon](https://www.patreon.com/SecurityFirstAI)**
+**[Support Security First AI on Patreon](https://www.patreon.com/SecurityFirstAI)** &middot; **[Sponsor @shortleashai on GitHub](https://github.com/sponsors/shortleashai)**
 
-Patreon is pure gratuity: no tiers to climb and nothing gated behind a membership. Tips are voluntary and cover hosting and the time that goes into testing configurations and writing the samples. The work stays the same for everyone.
+Both are pure gratuity: no tiers to climb and nothing gated behind a membership. Tips are voluntary and cover hosting and the time that goes into testing configurations and writing the samples. The work stays the same for everyone.
 

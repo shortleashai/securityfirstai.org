@@ -102,6 +102,12 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
   the repo comes from .github/FUNDING.yml (patreon: SecurityFirstAI). It is pure
   gratuity: no tiers and no gated content, so keep the About copy free of
   "early access" or member-benefit wording.
+- GitHub Sponsors: live at github.com/sponsors/shortleashai, also in FUNDING.yml
+  (github: shortleashai) and linked from the About page and footer. The repo
+  Sponsorships feature flag (hasSponsorshipsEnabled) is ON: without it the
+  Sponsor button does not render even with a correct FUNDING.yml. Set via the
+  GraphQL updateRepository mutation; the UI checkbox is Settings > General >
+  Features > Sponsorships.
 - Buy Me a Coffee: not created yet. When it is, add `buy_me_a_coffee: <handle>`
   to .github/FUNDING.yml and decide whether the footer carries both links.
 - Sample permissions files carry `//` comments (JSONC). They are not valid
