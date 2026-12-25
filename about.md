@@ -24,9 +24,9 @@ Feedback is welcome, especially on the untested Claude Code samples: open an iss
 
 ## Support the work
 
-Everything here is free and stays free. If a post or a Chat Pack saved you time, you can buy me a coffee on Patreon:
+Everything here is free and stays free. If a post or a sample file saved you time, you can say thanks on Patreon:
 
-**[☕ Support Security First AI on Patreon](https://www.patreon.com/YOUR-PATREON-HANDLE)**
+**[Support Security First AI on Patreon](https://www.patreon.com/SecurityFirstAI)**
 
-Tips are voluntary and cover hosting and the time that goes into testing configurations and writing the packs. Early access to new Chat Packs is available for Patreon members.
+Patreon is pure gratuity: no tiers to climb and nothing gated behind a membership. Tips are voluntary and cover hosting and the time that goes into testing configurations and writing the samples. The work stays the same for everyone.
 

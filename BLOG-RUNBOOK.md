@@ -97,10 +97,13 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
 
 ## To-do
 
-- Patreon: not created yet. The Support section on /about/ still has a
-  placeholder link (patreon.com/YOUR-PATREON-HANDLE). Once the page exists,
-  update the link in about.md and add a Patreon link to the footer in
-  _layouts/default.html if wanted.
+- Patreon: live at patreon.com/SecurityFirstAI. Linked from the Support section
+  on /about/ and from the footer in _layouts/default.html; the Sponsor button on
+  the repo comes from .github/FUNDING.yml (patreon: SecurityFirstAI). It is pure
+  gratuity: no tiers and no gated content, so keep the About copy free of
+  "early access" or member-benefit wording.
+- Buy Me a Coffee: not created yet. When it is, add `buy_me_a_coffee: <handle>`
+  to .github/FUNDING.yml and decide whether the footer carries both links.
 - Sample permissions files carry `//` comments (JSONC). They are not valid
   strict JSON, so `python3 -m json.tool` fails on them. Decide whether to note
   that in the post or ship a comment-free copy alongside. Left as-is on purpose.
