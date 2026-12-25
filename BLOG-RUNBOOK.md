@@ -108,8 +108,9 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
   Sponsor button does not render even with a correct FUNDING.yml. Set via the
   GraphQL updateRepository mutation; the UI checkbox is Settings > General >
   Features > Sponsorships.
-- Buy Me a Coffee: not created yet. When it is, add `buy_me_a_coffee: <handle>`
-  to .github/FUNDING.yml and decide whether the footer carries both links.
+- Buy Me a Coffee: live at buymeacoffee.com/securityfirstai. Third support
+  channel, in FUNDING.yml (buy_me_a_coffee: securityfirstai), the About page
+  and the footer.
 - Sample permissions files carry `//` comments (JSONC). They are not valid
   strict JSON, so `python3 -m json.tool` fails on them. Decide whether to note
   that in the post or ship a comment-free copy alongside. Left as-is on purpose.
