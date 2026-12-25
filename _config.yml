@@ -12,3 +12,15 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-redirect-from
+
+# Files kept in the repo but not published to the website.
+exclude:
+  - README.md
+  - BLOG-RUNBOOK.md
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .sass-cache/
+  - .jekyll-cache/

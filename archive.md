@@ -11,20 +11,20 @@ permalink: /archive/
 </header>
 
 {% assign all_tags = "" | split: "" %}
-{% for post in site.posts %}{% for tag in post.tags %}{% assign t = tag | slugify %}{% unless all_tags contains t %}{% assign all_tags = all_tags | push: t %}{% endunless %}{% endfor %}{% endfor %}
+{% for post in site.posts %}{% for tag in post.tags %}{% unless all_tags contains tag %}{% assign all_tags = all_tags | push: tag %}{% endunless %}{% endfor %}{% endfor %}
 
 <div class="topic-filter" id="topic-filter">
   <a href="{{ '/archive/' | relative_url }}" data-topic="">All</a>
   {% for tag in all_tags %}
-    <a href="{{ '/archive/' | relative_url }}?topic={{ tag }}" data-topic="{{ tag }}">{{ tag | replace: '-', ' ' | capitalize }}</a>
+    <a href="{{ '/archive/' | relative_url }}?topic={{ tag | slugify }}" data-topic="{{ tag | slugify }}">{{ tag }}</a>
   {% endfor %}
 </div>
 
 {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" | sort: "name" %}
-{% for year in posts_by_year reversed %}
+{% for year in posts_by_year %}
   <h2 class="archive-year">{{ year.name }}</h2>
   <ul class="archive-list">
-    {% for post in year.items %}
+    {% for post in year.items reversed %}
       <li data-tags="{% for tag in post.tags %}{{ tag | slugify }} {% endfor %}">
         <span class="archive-date">{{ post.date | date: "%b %-d" }}</span>
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>

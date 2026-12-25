@@ -19,18 +19,30 @@ How to manage https://securityfirstai.org — written to be actionable without c
 ## Structure
 
 ```
-_config.yml          site title/desc/url; permalink: /posts/:slug/
-_layouts/default.html  shell: header (Posts/Archive/About/GitHub), footer, favicon, og:image, rss link
+_config.yml          site title/desc/url; permalink: /posts/:slug/; exclude list (README, BLOG-RUNBOOK, scripts not published)
+_layouts/default.html  shell: head/SEO, header (Blog/Archive/Podcasts/News/Projects/Now/About/Contact/GitHub), footer, favicon, rss link, Cloudflare analytics beacon
+_layouts/page.html     generic page: eyebrow, h1, lede, then body
 _layouts/post.html     post page: h1, byline (author + reading time), post-footer links, giscus comments
 index.html             home: hero + auto-list of site.posts with per-post thumbnails
-archive.md             /archive/ — year-grouped timeline, oldest first, auto
+archive.md             /archive/ — year-grouped timeline, oldest first, topic filter
 _posts/                YYYY-MM-DD-slug.md = one post, published at /posts/slug/
 about.md               /about/
+contact.md             /contact/ — Web3Forms form (access key in the page, by design)
+news.md                /news/ — news sources from _data/news.yml + headline from _data/news_latest.yml
+podcasts.md            /podcasts/ — podcasts from _data/podcasts.yml + episode from _data/latest.yml
+projects.md            /projects/
+now.md                 /now/
 404.html               custom not-found
+_data/news.yml         news source list (name, url, image, description, feed)
+_data/podcasts.yml     podcast list (same fields)
+scripts/               update_news.py, update_podcasts.py — run daily by workflows, write the generated _data files
+.github/workflows/     news.yml, podcasts.yml — daily 06:23 / 06:17 UTC + manual dispatch
 assets/css/style.css   all styling; CSS vars, light+dark via prefers-color-scheme
+assets/fonts/          self-hosted Newsreader + IBM Plex Mono woff2
 assets/img/favicon.svg, lumo-permissions-thumbnail.jpg
 samples/<topic>/   downloadable files that belong to a post
 CNAME                  securityfirstai.org
+.gitignore             _site, caches, vendor, OS/editor noise
 ```
 
 ## Publishing a post
@@ -44,7 +56,7 @@ layout: post
 title: "Post Title"
 date: YYYY-MM-DD
 description: "One-sentence summary for search/social cards."
-image: /lumo-permissions-thumbnail.jpg
+image: /assets/img/lumo-permissions-thumbnail.jpg
 author: Short Leash
 ---
 ```
@@ -57,7 +69,7 @@ author: Short Leash
 Edit the file, commit, push. The Build/Deployments tab shows progress; the
 `github-pages` environment holds one deployment per push (a log, not a quota).
 
-## Pending / next ideas
+## Live features and where they are configured
 
 - Analytics: live. Cloudflare Web Analytics beacon (token 850c62fa... in
   _layouts/default.html, before </body>). Installed via the "Enable with JS
@@ -69,10 +81,29 @@ Edit the file, commit, push. The Build/Deployments tab shows progress; the
   pathname, theme follows preferred_color_scheme). Config lives in
   _layouts/post.html. If the repo is renamed, update data-repo there and
   reinstall/verify the giscus GitHub app on the new name.
+- News and podcasts: the /news/ and /podcasts/ pages read _data/news.yml and
+  _data/podcasts.yml for the source list, and the generated _data/news_latest.yml
+  and _data/latest.yml for the headline/episode line. Both generated files are
+  rewritten daily by the two workflows; edit the source lists, never the
+  generated files. Add a source by copying a block in the source .yml and
+  committing — the push triggers the workflow.
+- Contact form: Web3Forms (access key is a hidden field in contact.md; the key
+  is harmless to publish, it only routes submissions to the inbox). Topic chips
+  set the hidden `subject` field. A honeypot checkbox named `botcheck` is in place.
 - The old URL /linkedin-post-lumo-permissions-security.html redirects via
   jekyll-redirect-from. If that plugin is dropped, keep a manual redirect page.
 - If renaming the GitHub account again: update remote URL, links in _posts and
   about.md, the TXT challenge record name, and repo-local git user.email.
+
+## To-do
+
+- Patreon: not created yet. The Support section on /about/ still has a
+  placeholder link (patreon.com/YOUR-PATREON-HANDLE). Once the page exists,
+  update the link in about.md and add a Patreon link to the footer in
+  _layouts/default.html if wanted.
+- Sample permissions files carry `//` comments (JSONC). They are not valid
+  strict JSON, so `python3 -m json.tool` fails on them. Decide whether to note
+  that in the post or ship a comment-free copy alongside. Left as-is on purpose.
 
 ## Known quirks
 

@@ -1,0 +1,13 @@
+# Local build output and caches (Jekyll / Bundler)
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+Gemfile.lock
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
