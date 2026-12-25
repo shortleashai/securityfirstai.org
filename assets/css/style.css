@@ -100,7 +100,11 @@ main.wrap { padding: 40px 24px 80px; }
   text-decoration: none;
   letter-spacing: -0.015em;
   white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
+.site-logo { display: block; border-radius: 7px; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 0 18px; padding: 10px 0; border-top: 1px solid var(--border); margin-top: 10px; width: 100%; }
 .site-nav a { color: var(--muted); text-decoration: none; font-size: var(--fs-ui); }
 .site-nav a:hover { color: var(--accent); }
@@ -163,6 +167,7 @@ main.wrap { padding: 40px 24px 80px; }
 
 /* ---------- Home: hero ---------- */
 .hero { margin: 0 0 12px; }
+.hero-logo { display: block; margin: 4px 0 18px; }
 .hero h1 {
   font-family: var(--serif);
   font-weight: 600;
