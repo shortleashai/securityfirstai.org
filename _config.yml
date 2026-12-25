@@ -2,7 +2,7 @@ title: Security First AI
 description: Notes on AI agent security, permissions, and the tools I break on purpose.
 url: https://securityfirstai.org
 baseurl: ""
-logo: /assets/img/lumo-permissions-thumbnail.jpg
+logo: /assets/img/logo/logo-512.png
 markdown: kramdown
 
 permalink: /posts/:slug/
