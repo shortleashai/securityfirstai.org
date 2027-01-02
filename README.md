@@ -1,5 +1,7 @@
 # Security First AI — securityfirstai.org
 
+Version: 01.00.00
+
 Source of the blog at <https://securityfirstai.org>: notes on AI agent
 security, permissions, and the tools I break on purpose.
 
